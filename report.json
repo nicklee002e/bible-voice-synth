@@ -1,0 +1,18 @@
+{
+ "prompt_wav": "extras/cosyvoice/prompts/fem_s43.wav",
+ "prompt_text": "그 안에는 논 서른 마지기 땅문서와 편지 한 장이 들어 있었지요.",
+ "model_load_sec": 9.6,
+ "runs": [
+  {
+   "file": "scene_speed1.wav",
+   "mode": "scene",
+   "speed": 1.0,
+   "audio_sec": 5.2,
+   "speech_only_sec": 5.2,
+   "syllables": 21,
+   "syllables_per_min_speech": 242,
+   "compute_sec": 30.4,
+   "rtf": 5.85
+  }
+ ]
+}
